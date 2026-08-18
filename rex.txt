@@ -1,0 +1,205 @@
+    1  ls
+    2  cd f/
+    3  cd /f
+    4  ls
+    5  cd f:/
+    6  cd /d
+    7  ls
+    8  cd fsd
+    9  ls
+   10  fsd college
+   11  cd fsd college
+   12  cd fsd college
+   13  cd D:\FSD\FSD COLLEGE
+   14  cd fsd
+   15  ls
+   16  ls -a
+   17  ls 
+   18  ls -l
+   19  sudo cd fsd college
+   20  clear
+   21  git --verision
+   22  git config --global user.name "Rohith"
+   23  git config --global user.email "rohith177rv2@gmail.com"
+   24  git config --global user.email
+   25  git config --global user.name
+   26  mkdir git-practice 
+   27  ls
+   28  cd git-practice
+   29  ls
+   30  git init
+   31  echo ROHITH IS THERE> hammer.txt
+   32  git status
+   33  git add hammer.txt
+   34  git status
+   35  git commit -m "first"
+   36  git log
+   37  git status
+   38  git add .
+   39  git commit -m "second time" 
+   40  git log
+   41  git branch child
+   42  ls
+   43  git switch -c child
+   44  git switch child
+   45  ls
+   46  pwd
+   47  git branch 
+   48  git add .
+   49  git commit -m "in child"
+   50  ls
+   51  git status
+   52  git status
+   53  git switch master
+   54  ls
+   55  git switch child
+   56  git add .
+   57  git commit -m ""
+   58  git commit -m "in child2"
+   59  git switch master
+   60  git marge master
+   61  git marge child
+   62  git merge child
+   63  s
+   64  :q!
+   65  git remote add origin https://github.com/rohith177rv2-netizen/Example.git
+   66  git remote -v
+   67  git branch
+   68  git branch -M main
+   69  git branch -u origin main
+   70  branch
+   71  git branch
+   72  git branch -M parent
+   73  git log 
+   74  ls
+   75  git push -u origin parent
+   76  git pulll
+   77  git pull
+   78  ls
+   79  git ls
+   80  ls
+   81  git add hammer.txt
+   82  git commit -m "this is first time i am adding to the github through gitbash"
+   83  git push
+   84  git log --oneline
+   85  git status
+   86  git add hammer.txt
+   87  git commit - m "this is second time"
+   88  git commit -m "this is second time"
+   89  git push 
+   90  ls
+   91  ls
+   92  clear
+   93  pwd
+   94  git remote -v
+   95  pwd
+   96  cd :f/
+   97  cd ..
+   98  pwd
+   99  ls
+  100  ls
+  101  pwd
+  102  ls
+  103  dir
+  104  git config --global user.name "Rohith" 
+  105  git config --global user.email "Rohith177rv2@gmail.com" 
+  106  git config --global user.email "rohith177rv2@gmail.com" 
+  107  pwd
+  108  cd :d/
+  109  cd ..
+  110  cd ..
+  111  cd ..
+  112  cd :d/
+  113  cd d:/
+  114  ls
+  115  cd fsd
+  116  ls
+  117  mkdir git-my-project
+  118  cd git-my-project
+  119  git inti
+  120  git init
+  121  echo "HEllo rex is there you" > hello.txt
+  122  cat hello.txt
+  123  git status
+  124  git add hello.txt
+  125  git status
+  126  git commit -m "this is second time" 
+  127  git branch
+  128  git branch rex
+  129  git switch rex
+  130  git switch 
+  131  git switch master
+  132  git switch rex
+  133  git switch master
+  134  git switch rex
+  135  git status
+  136  git add.
+  137  git add .
+  138  git commit -m "Changed in the branch"
+  139  git switch master
+  140  git remote -v
+  141  git remote add Free-fire  https://github.com/rohith177rv2-netizen/Example.t
+  142  git remote -v
+  143  git push -u origin rex
+  144  git push -u free-fire rex
+  145  git remote add fire [200~https://github.com/rohith177rv2-netizen/temp.git~
+  146  git remote -v
+  147  git push -u free-fire rex
+  148  git push -u free-fire master
+  149  git push -u origin master
+  150  git merege rex
+  151  git merge rex
+  152  git remote add free-fire https://github.com/rohith177rv2-netizen/temp.git
+  153  git remote
+  154  git push -u free-fire master
+  155  git switch rex
+  156  git commit -m "this in the branch"
+  157  git push -u rex rex
+  158  git push -u free-fire rex
+  159  pwd
+  160  cd ..
+  161  cd ..
+  162  cd ..
+  163  cd d:/
+  164  ls
+  165  cd fsd
+  166  ls
+  167  git-exam
+  168  git init
+  169  ls
+  170  ls
+  171  history
+  172  ls -a
+  173  rm .git
+  174  rmdir .git
+  175  ls -l
+  176  ls -a -l
+  177  cd c:/
+  178  cd ..
+  179  cd d:/
+  180  cd fsd
+  181  ls
+  182  cd ..
+  183  cd ..
+  184  cd e:/
+  185  ls
+  186  mkdir git-exam 
+  187  ls
+  188  cd git-exam
+  189  ls
+  190  clear
+  191  ls
+  192  git init
+  193  git config -g username "rohith"
+  194  git config -g useremail "rohith177rv2@gmail.com"
+  195  git config useremail "rohith177rv2@gmail.com"
+  196  history
+  197  clear
+  198  git config -global username "rohith"
+  199  git config --global username "rohith"
+  200  history
+  201  git config --global user.name "rohith
+  202  git config --global user.name "rohith"
+  203  git config --global user.email "rohith177rv2@gmail.com"
+  204  ls
+  205  history | cat >> rex.txt
